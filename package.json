@@ -1,0 +1,1 @@
+{"description":"Long-only CBBTC 1-minute bar scalper for the make.fun BTC race","engines":{"node":">=22"},"license":"MIT","main":"main.ts","name":"btc-race-4h-20261201-1000","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
